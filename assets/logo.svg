@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="Logo ARA 688 — barômetro de latão com raio">
+  <rect x="14" y="14" width="212" height="212" rx="28" fill="#7a4e2b" stroke="#5d3a1e" stroke-width="6"/>
+  <circle cx="120" cy="112" r="76" fill="#f7efdb" stroke="#4a2f18" stroke-width="9"/>
+  <path d="M 62 142 A 64 64 0 0 1 178 142" fill="none" stroke="#c9ab7c" stroke-width="3"/>
+  <g font-family="Georgia,serif" font-size="14" fill="#4a2f18" text-anchor="middle">
+    <text x="72" y="128">chuva</text>
+    <text x="120" y="62">variável</text>
+    <text x="168" y="128">sol</text>
+  </g>
+  <line x1="120" y1="138" x2="76" y2="96" stroke="#b3542e" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="120" cy="138" r="9" fill="#8a5a33" stroke="#4a2f18" stroke-width="2"/>
+  <text x="120" y="172" text-anchor="middle" font-size="22" fill="#e8a13a">⚡</text>
+  <text x="120" y="214" text-anchor="middle" font-family="Georgia,serif" font-size="19" font-weight="bold" fill="#f4ead2">ARA 688</text>
+</svg>
